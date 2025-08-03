@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=for, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+form {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+
+    form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+     label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+      color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .gender-group {
+      margin-bottom: 20px;
+    }
+
+    .gender-group label {
+      display: inline-block;
+      margin-right: 10px;
+      font-weight: normal;
+    }
+
+    .gender-group input {
+      margin-right: 5px;
+    }
+
+ button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #357ab8;
+    }
+  </style>
+</head>
+<body>
+    <form >
+        <h2>Registration Form</h2>
+        <div>
+        <label for="firstname"> First Name</label>
+       <input type="text" name="firstname" id="firstname" placeholder="First Name"/>
+       </div>
+
+       <div>
+       <label for="surname">  SurName</label>
+       <input type="text" name="surname" id="surname" placeholder="Surname"/><br>
+       </div>
+
+       <div>
+        <label for="email"> Email</label>
+       <input type="email" name="email" id="email" placeholder="Email"/><br>
+       </div>
+       
+       <div>
+       <label for="password"> Password</label>
+       <input type="password" name="password" id="password"   placeholder="password"/><br>
+       </div>
+      
+       <div class="gender-group">
+        <label>Gender:</label>
+       <input type="radio" name="gender" id="male" />
+        <label for="gender" >Male</label>
+       
+        <input type="radio" name="gender" id="female"/>
+        <label for="gender" >Female</label>
+
+        <input type="radio" name="gender" id="custom"/>
+        <label for="gender" >Others</label>
+        </div>
+        <button type="submit">Submit</button>
+        
+    </form>
+</body>
+</html>
